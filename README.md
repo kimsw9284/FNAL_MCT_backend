@@ -53,7 +53,7 @@ graph TD
     Slot11 ==>|"Fiber [9,9] -> [13,24]"| Fed0
 
     %% Slot 13 (Aggregator) -> DTH Fed 1
-    Slow 13 ==>|"Fiber [12,1] -> [2,11]"| Fed1
+    Slot13 ==>|"Fiber [12,1] -> [2,11]"| Fed1
 
     %% Disconnected / Future Links
     Slot7 -.-|"100G Ethernet (via DAQ0)"| DAQServer
